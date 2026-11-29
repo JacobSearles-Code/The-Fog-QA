@@ -89,10 +89,10 @@ router.get('/reports-over-time', async (request, response) => {
                 )
 
             SELECT dates.report_date,
-                   COUNT(Bug_Reports.date_created) AS total
+                   COUNT(Bug_Reports.created_date) AS total
             FROM dates
                      LEFT JOIN Bug_Reports
-                               ON DATE (Bug_Reports.date_created) = dates.report_date
+                               ON DATE (Bug_Reports.created_date) = dates.report_date
             GROUP BY dates.report_date
             ORDER BY dates.report_date;
         `);
@@ -119,10 +119,10 @@ router.get('/resolved-over-time', async (request, response) => {
                 )
 
             SELECT dates.resolution_date,
-                   COUNT(Bug_Reports.date_updated) AS total_resolved
+                   COUNT(Bug_Reports.updated_date) AS total_resolved
             FROM dates
                      LEFT JOIN Bug_Reports
-                               ON DATE (Bug_Reports.date_updated) = dates.resolution_date
+                               ON DATE (Bug_Reports.updated_date) = dates.resolution_date
                 AND Bug_Reports.status = 'resolved'
             GROUP BY dates.resolution_date
             ORDER BY dates.resolution_date;
