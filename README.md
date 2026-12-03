@@ -41,7 +41,7 @@ According to Sauce Labs' *2023 Gaming Experience Report*, which surveyed 150 gam
 | **36%** | Of developers struggled to receive feedback in a timely manner. |
 | **74%** | Of gamers avoid purchasing games from developers who have previously released buggy games. |
 
-*Source: [Sauce Labs (2023), Gaming Experience Report](https://saucelabs.com/resources/reports/gaming-experience-report).*
+*Source: [Sauce Labs (2023), Gaming Experience Report](https://info.saucelabs.com/rs/468-XBT-687/images/Sauce_Labs_2023_Gaming_Experience_Report.pdf?).*
 
 These findings demonstrate the importance of having an organized approach to bug reporting, communication, and defect management.
 
